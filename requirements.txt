@@ -11,6 +11,6 @@ torch==2.16.0
 transformers==5.27.1
 jedi==0.20.2
 numpy==2.5.5
-urllib3==2.8.0
+urllib3==2.8.1
 gunicorn==27.0.1
 flask==3.1.3
